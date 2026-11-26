@@ -10,6 +10,7 @@ schematics/
 screenshots/
 patchouli_books/
 options.txt
+ESM/
 
 # Shader files
 shaderpacks/*.zip
