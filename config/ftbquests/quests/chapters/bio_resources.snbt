@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bio_resources"
+	group: "0661098EAF50F645"
+	icon: {
+		id: "resource_capsules:bio_catalyst"
+	}
+	id: "06CBCFB6B68E9A59"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

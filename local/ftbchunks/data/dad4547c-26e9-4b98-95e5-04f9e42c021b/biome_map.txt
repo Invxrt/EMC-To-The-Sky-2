@@ -1,0 +1,7 @@
+#2DC minecraft:deep_dark
+#4CA minecraft:dripstone_caves
+#010 minecraft:forest
+#3DC minecraft:plains
+#67B minecraft:savanna
+#706 minecraft:savanna_plateau
+#421 minecraft:stony_peaks

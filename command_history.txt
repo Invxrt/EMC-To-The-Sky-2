@@ -1,1 +1,7 @@
 /kubejsstudio
+/summon pig
+/skyblock generate template
+/skyblock generate template "default"
+/summon minecraft:zombie
+/gamemode survival
+/spawn

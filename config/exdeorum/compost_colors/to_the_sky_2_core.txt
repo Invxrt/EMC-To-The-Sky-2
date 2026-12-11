@@ -1,0 +1,19 @@
+// Compost colors for to_the_sky_2_core. You may add your own colors, change existing ones, or remove colors that aren't needed.
+tier_1_large_core, #ffffff
+tier_1_large_shard, #ffffff
+tier_1_medium_core, #ffffff
+tier_1_medium_shard, #ffffff
+tier_1_small_core, #ffffff
+tier_1_small_shard, #ffffff
+tier_2_large_core, #ffffff
+tier_2_large_shard, #ffffff
+tier_2_medium_core, #ffffff
+tier_2_medium_shard, #ffffff
+tier_2_small_core, #ffffff
+tier_2_small_shard, #ffffff
+tier_3_large_core, #ffffff
+tier_3_large_shard, #ffffff
+tier_3_medium_core, #ffffff
+tier_3_medium_shard, #ffffff
+tier_3_small_core, #ffffff
+tier_3_small_shard, #ffffff

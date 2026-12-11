@@ -1,6 +1,6 @@
 StartupEvents.registry('item', event => {
     // T1 Cores
-    event.create('t1_small_core').texture('kubejs:item/temp').displayName('Tier 1 Small Core')
+    event.create('t1_small_core').texture('kubejs:item/animtest').displayName('Tier 1 Small Core')
     event.create('t1_medium_core').texture('kubejs:item/temp').displayName('Tier 1 Medium Core')
     event.create('t1_large_core').texture('kubejs:item/temp').displayName('Tier 1 Large Core')
     // T2 Cores

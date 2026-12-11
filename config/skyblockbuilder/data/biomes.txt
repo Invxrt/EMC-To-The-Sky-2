@@ -18,6 +18,11 @@ ars_nouveau:archwood_forest
 ars_nouveau:jar
 compactmachines:machine
 mahoutsukai:marble
+masterfulbotany:alfheim_hills
+masterfulbotany:alfheim_lakes
+masterfulbotany:alfheim_plains
+masterfulbotany:dreamwood_forest
+masterfulbotany:golden_fields
 minecraft:badlands
 minecraft:bamboo_jungle
 minecraft:basalt_deltas

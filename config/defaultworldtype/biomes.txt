@@ -1,4 +1,7 @@
-106 possible biomes found:
+111 possible biomes found:
+- "masterfulbotany:alfheim_hills"
+- "masterfulbotany:alfheim_lakes"
+- "masterfulbotany:alfheim_plains"
 - "ars_nouveau:archwood_forest"
 - "minecraft:badlands"
 - "minecraft:bamboo_jungle"
@@ -22,6 +25,7 @@
 - "twilightforest:dense_forest"
 - "twilightforest:dense_mushroom_forest"
 - "minecraft:desert"
+- "masterfulbotany:dreamwood_forest"
 - "minecraft:dripstone_caves"
 - "twilightforest:enchanted_forest"
 - "minecraft:end_barrens"
@@ -42,6 +46,7 @@
 - "twilightforest:glacier"
 - "ad_astra:glacio_ice_peaks"
 - "ad_astra:glacio_snowy_barrens"
+- "masterfulbotany:golden_fields"
 - "minecraft:grove"
 - "twilightforest:highlands"
 - "twilightforest:highlands_underground"

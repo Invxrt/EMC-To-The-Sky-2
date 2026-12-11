@@ -1,0 +1,8 @@
+#52B53D minecraft:air
+#CF9397 productivemetalworks:black_fire_bricks
+#B521EE productivemetalworks:black_foundry_controller
+#79149E productivemetalworks:black_foundry_drain
+#3A63BC productivemetalworks:black_foundry_tank
+#F522F4 minecraft:chest
+#3F84B7 minecraft:grass_block
+#43BA3B productivemetalworks:liquid_heating_coil
