@@ -25,5 +25,9 @@
 	chapter_group.55B95F1B48F3CBA1.title: "Welcome:"
 	chapter_group.5FC9671E4BA04A5C.title: "Chapter 3:"
 	file.0000000000000001.title: "EMC: To The Sky 2"
+	quest.150C232F5C0B83D6.quest_desc: [
+		"{\"ftb:custom\":\"pagebreak\"}"
+		"(new page placeholder text)"
+	]
 	task.5E54C82FD84103AB.title: "Welcome to EMC: To The Sky 2!"
 }

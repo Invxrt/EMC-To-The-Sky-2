@@ -1,0 +1,75 @@
+getting_started (31A44925341D005B): imported from chapters/getting_started.snbt
+bio_resources (06CBCFB6B68E9A59): imported from chapters/bio_resources.snbt
+this_isnt_tinkers (2EFE6F899C75E125): imported from chapters/this_isnt_tinkers.snbt
+real_steel (79F9FDC2DD8CC94F): imported from chapters/real_steel.snbt
+create (36328CC59C100D8C): imported from chapters/create.snbt
+basic_storage (54EF2C7178F9D860): imported from chapters/basic_storage.snbt
+tier_2_generator (1C251EF5CF9C8DED): imported from chapters/tier_2_generator.snbt
+ae2 (12FAE06F3ABE6434): imported from chapters/ae2.snbt
+projecte (3807B5A8E407F017): imported from chapters/projecte.snbt
+oritech (656423E43CDB4780): imported from chapters/oritech.snbt
+jdt (5E2007EF68B124F3): imported from chapters/jdt.snbt
+powah (0B4BD784C51441E8): imported from chapters/powah.snbt
+botnia (19E657AD8EE5D193): imported from chapters/botnia.snbt
+flux_networks (7B7DABE58DCEDF63): imported from chapters/flux_networks.snbt
+industrial_foregoing (432153D08DC37099): imported from chapters/industrial_foregoing.snbt
+tier_3_generator (715619F2E9875E84): imported from chapters/tier_3_generator.snbt
+mystical_argiculture (42CE9D140862C8F6): imported from chapters/mystical_argiculture.snbt
+productive_bees (26413902341F488B): imported from chapters/productive_bees.snbt
+mekanism (2618DF020F143439): imported from chapters/mekanism.snbt
+getting_started/welcome_to_emc_to_the_sky_2 (52C3EFEDB5B3B3B6): imported
+getting_started/welcome_to_emc_to_the_sky_2 (52C3EFEDB5B3B3B6): no title, named after its first task
+getting_started/gravel (607DE3CE37EF225A): imported
+getting_started/gravel (607DE3CE37EF225A): no title, named after its first task item
+getting_started/sand (0D7F957FCD76963B): imported
+getting_started/sand (0D7F957FCD76963B): no title, named after its first task item
+getting_started/compressed_grout (150C232F5C0B83D6): imported
+getting_started/compressed_grout (150C232F5C0B83D6): no title, named after its first task item
+getting_started/compressed_grout (150C232F5C0B83D6): description markup removed (images, page breaks, other {...})
+getting_started/dust (515E56C49BA04F85): imported
+getting_started/dust (515E56C49BA04F85): no title, named after its first task item
+getting_started/fire_brick (48615E382DF32E5F): imported
+getting_started/fire_brick (48615E382DF32E5F): no title, named after its first task item
+getting_started/glass (145CDBD04AA93DB0): imported
+getting_started/glass (145CDBD04AA93DB0): no title, named after its first task item
+getting_started/black_foundry_controller (640B6E18715E5517): imported
+getting_started/black_foundry_controller (640B6E18715E5517): no title, named after its first task item
+getting_started/tier_1_small_core (5AA643F8B5702688): imported
+getting_started/tier_1_small_core (5AA643F8B5702688): no title, named after its first task item
+getting_started/cobblestone (4F576B9B51AA6CB4): imported
+getting_started/cobblestone (4F576B9B51AA6CB4): no title, named after its first task item
+getting_started/tier_1_small_shard (422A6E5A2ECCD712): imported
+getting_started/tier_1_small_shard (422A6E5A2ECCD712): no title, named after its first task item
+getting_started/iron_nugget (61AC5D505932A433): imported
+getting_started/iron_nugget (61AC5D505932A433): no title, named after its first task item
+getting_started/copper_nugget (3561FB1AE051B635): imported
+getting_started/copper_nugget (3561FB1AE051B635): no title, named after its first task item
+getting_started/redstone (3D3334F00972BB8D): imported
+getting_started/redstone (3D3334F00972BB8D): no title, named after its first task item
+getting_started/coal (31E64639AE182C97): imported
+getting_started/coal (31E64639AE182C97): no title, named after its first task item
+getting_started/tin_nugget (1C1DB8A852790EE2): imported
+getting_started/tin_nugget (1C1DB8A852790EE2): no title, named after its first task item
+keep: true on 21 detect tasks, FTB Quests never lowers their progress
+getting_started: wrote 16 quests
+bio_resources: wrote 0 quests
+this_isnt_tinkers: wrote 0 quests
+real_steel: wrote 0 quests
+create: wrote 0 quests
+basic_storage: wrote 0 quests
+tier_2_generator: wrote 0 quests
+ae2: wrote 0 quests
+projecte: wrote 0 quests
+oritech: wrote 0 quests
+jdt: wrote 0 quests
+powah: wrote 0 quests
+botnia: wrote 0 quests
+flux_networks: wrote 0 quests
+industrial_foregoing: wrote 0 quests
+tier_3_generator: wrote 0 quests
+mystical_argiculture: wrote 0 quests
+productive_bees: wrote 0 quests
+mekanism: wrote 0 quests
+book.json: wrote 3 chapter groups
+book.json: added an inventory button, change or remove it in the book settings
+ftbquests_ids.json: mapped 16 FTB Quests quest ids for progress migration

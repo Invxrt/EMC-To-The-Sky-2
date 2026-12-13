@@ -1,34 +1,9 @@
 StartupEvents.registry('item', event => {
-    // T1 Cores
-    event.create('t1_small_core').texture('kubejs:item/animtest').displayName('Tier 1 Small Core')
-    event.create('t1_medium_core').texture('kubejs:item/temp').displayName('Tier 1 Medium Core')
-    event.create('t1_large_core').texture('kubejs:item/temp').displayName('Tier 1 Large Core')
-    // T2 Cores
-    event.create('t2_small_core').texture('kubejs:item/temp').displayName('Tier 2 Small Core')
-    event.create('t2_medium_core').texture('kubejs:item/temp').displayName('Tier 2 Medium Core')
-    event.create('t2_large_core').texture('kubejs:item/temp').displayName('Tier 2 Large Core')
-    // T3 Cores
-    event.create('t3_small_core').texture('kubejs:item/temp').displayName('Tier 3 Small Core')
-    event.create('t3_medium_core').texture('kubejs:item/temp').displayName('Tier 3 Medium Core')
-    event.create('t3_large_core').texture('kubejs:item/temp').displayName('Tier 3 Large Core')
-
-    // T1 Shards
-    event.create('t1_small_shard').texture('kubejs:item/temp').displayName('Tier 1 Small Shard')
-    event.create('t1_medium_shard').texture('kubejs:item/temp').displayName('Tier 1 Medium Shard')
-    event.create('t1_large_shard').texture('kubejs:item/temp').displayName('Tier 1 Large Shard')
-    // T2 Shards
-    event.create('t2_small_shard').texture('kubejs:item/temp').displayName('Tier 2 Small Shard')
-    event.create('t2_medium_shard').texture('kubejs:item/temp').displayName('Tier 2 Medium Shard')
-    event.create('t2_large_shard').texture('kubejs:item/temp').displayName('Tier 2 Large Shard')
-    // T3 Shards
-    event.create('t3_small_shard').texture('kubejs:item/temp').displayName('Tier 3 Small Shard')
-    event.create('t3_medium_shard').texture('kubejs:item/temp').displayName('Tier 3 Medium Shard')
-    event.create('t3_large_shard').texture('kubejs:item/temp').displayName('Tier 3 Large Shard')
-
+    // N/A
+    event.create('temp').texture('kubejs:item/animtest').displayName('Temp Item')
     // Mod Specific Cores
     event.create('create_core').texture('kubejs:item/temp').displayName('Create Core')
     event.create('mekanism_core').texture('kubejs:item/temp').displayName('Mekanism Core')
-    event.create('thermal_core').texture('kubejs:item/temp').displayName('Thermal Core')
     event.create('ae2_core').texture('kubejs:item/temp').displayName('Applied Energistics 2 Core')
     event.create('botania_core').texture('kubejs:item/temp').displayName('Botania Core')
     event.create('immersiveengineering_core').texture('kubejs:item/temp').displayName('Immersive Engineering Core')
@@ -54,6 +29,9 @@ StartupEvents.registry('item', event => {
     event.create('jdt_shard').texture('kubejs:item/temp').displayName('Just Dire Things Shard')
 
 })
+StartupEvents.registry('block', event => {
+    event.create('compressed_grout').texture('kubejs:block/compressed_grout').displayName('Compressed Grout')
+})
 StartupEvents.registry('fluid', event => {
-
+    event.create('molten_grout').thickTexture(0x353535).bucketColor(0x353535).displayName('Molten Grout')
 })

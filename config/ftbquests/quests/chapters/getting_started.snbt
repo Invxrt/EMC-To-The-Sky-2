@@ -49,6 +49,11 @@
 				"515E56C49BA04F85"
 			]
 			id: "150C232F5C0B83D6"
+			tasks: [{
+				id: "2CEBBAF0F989621A"
+				item: { count: 1, id: "kubejs:compressed_grout" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: -2.5d
 		}

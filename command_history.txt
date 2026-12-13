@@ -1,7 +1,50 @@
-/kubejsstudio
-/summon pig
-/skyblock generate template
 /skyblock generate template "default"
 /summon minecraft:zombie
 /gamemode survival
 /spawn
+/kjs hand
+/recipe
+/reload
+/eq import
+/eq import ftbquests
+/eq economy
+/gamemode survival
+/gamemode creative
+/kjs hand
+/reload
+/kjs hand
+/reload
+/skyblock generate template
+/skyblock generate template "default"
+/eq scene capture
+/eq scene capture -12 67 11 -13 74 13
+/eq scene capture -12 67 11 -13 74 14
+/eq scene capture -12 67 11 -13 74 13
+/eq scene capture -12 67 11 -15 74 13
+/eq scene capture -12 67 11 -14 74 13
+/eq scene capture -12 67 11 -14 73 13
+/eq scene capture -12 67 11 -14 72 13
+/eq scene capture -12 69 11 -14 72 13
+/kjs hand
+/reload
+/eq scene capture 3 67 -5
+/eq scene capture 3 67 -5 2 69 -5
+/eq scene capture 3 67 -5 2 69 -6
+/eq scene capture 3 67 -5 2 69 -5
+/eq scene capture 3 67 -5 3 69 -5
+/eq scene capture 3 67 -5 1 69 -5
+/eq scene capture 6 69 -6
+/eq scene capture 6 69 -6 4 68 -2
+/eq scene capture 6 68 -6 4 68 -2
+/eq scene capture 6 67 -6 4 68 -2
+/eq scene capture 6 67 -6 4 69 -2
+/eq scene capture 6 67 -6 4 69 0
+/eq scene capture 6 67 -6 4 69 -5
+/eq scene capture 6 67 -6 4 69 -4
+/projecte setemc 1
+/kjs hand
+/reload
+/kjs hand
+/reload
+/kjs hand
+/reload

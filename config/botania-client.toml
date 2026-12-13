@@ -8,6 +8,8 @@ references = true
 splashes = true
 #Set this to true to add Botania's ambient music tracks to the in-game music rotation.
 ambientMusic = false
+#Set this to false to hide the exact mana numbers in item tooltips (tablets, rings, Terra Shatterer...) and only show the mana bar.
+showManaNumbers = true
 
 [rendering]
 	#Set this to false to disable the use of shaders for some of the mod's renders. (Requires game restart)
