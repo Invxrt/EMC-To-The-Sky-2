@@ -33,5 +33,5 @@ StartupEvents.registry('block', event => {
     event.create('compressed_grout').texture('kubejs:block/compressed_grout').displayName('Compressed Grout')
 })
 StartupEvents.registry('fluid', event => {
-    event.create('molten_grout').thickTexture(0x353535).bucketColor(0x353535).displayName('Molten Grout')
+    event.create('molten_grout').displayName('Molten Grout')
 })

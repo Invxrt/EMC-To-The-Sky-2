@@ -1,5 +1,3 @@
-/skyblock generate template "default"
-/summon minecraft:zombie
 /gamemode survival
 /spawn
 /kjs hand
@@ -42,6 +40,8 @@
 /eq scene capture 6 67 -6 4 69 -5
 /eq scene capture 6 67 -6 4 69 -4
 /projecte setemc 1
+/kjs hand
+/reload
 /kjs hand
 /reload
 /kjs hand
