@@ -1,0 +1,49 @@
+Detected that Windows reported recent critical or error events in the Application log,
+which can indicate that a process (including the Minecraft JVM) terminated unexpectedly.
+Scope: Application log; Levels: Error & Critical; Window: last ~15 seconds.
+
+If no java.exe (or related JVM processes) are listed below, you can disregard this message.
+To inspect these events manually:
+  1) Press Win+R, type "eventvwr.msc", press Enter.
+  2) Open "Windows Logs" → "Application".
+  3) Sort by Date and look for entries with Level = Error or Critical near the crash time.
+
+-----------------------
+Time: 2026-12-19 18:09:12.311 GMT
+Source: Application Error
+Event ID: 1000
+Level: Error
+
+Message:
+  Faulting application name: javaw.exe, version: 21.0.13.1, time stamp: 0xd03a2cdd
+  Faulting module name: OpenAL.dll, version: 1.23.1.0, time stamp: 0x647635a1
+  Exception code: 0xc0000409
+  Fault offset: 0x00000000000a2b05
+  Faulting process ID: 0x68f8
+  Faulting application start time: 0x01dd8fe3e8ea1623
+  Faulting application path: C:\Users\invxrt\curseforge\minecraft\Install\java\java-runtime-delta\bin\javaw.exe
+  Faulting module path: C:\Users\invxrt\curseforge\minecraft\Install\natives\neoforge-21.1.265\OpenAL.dll
+  Report ID: 43ee7d5a-da16-4496-a6df-09d185ec96a4
+  Faulting package full name: 
+  Faulting package-relative application ID:
+
+
+Details:
+  - Data[1]: javaw.exe
+  - Data[2]: 21.0.13.1
+  - Data[3]: d03a2cdd
+  - Data[4]: OpenAL.dll
+  - Data[5]: 1.23.1.0
+  - Data[6]: 647635a1
+  - Data[7]: c0000409
+  - Data[8]: 00000000000a2b05
+  - Data[9]: 68f8
+  - Data[10]: 01dd8fe3e8ea1623
+  - Data[11]: C:\Users\invxrt\curseforge\minecraft\Install\java\java-runtime-delta\bin\javaw.exe
+  - Data[12]: C:\Users\invxrt\curseforge\minecraft\Install\natives\neoforge-21.1.265\OpenAL.dll
+  - Data[13]: 43ee7d5a-da16-4496-a6df-09d185ec96a4
+  - Process ID: 26872 [0x68f8]
+  - Start Time: 2026-12-19 18:08:11.898 GMT [0x01dd8fe3e8ea1623]
+  - Exception Code: 3221226505 [0xc0000409]
+-----------------------
+

@@ -1,0 +1,41 @@
+[controller]
+	#Color the controller's screen by machine state. When false the screen keeps its green look.
+	#A controller can override these colors with unformedColor / idleColor / workingColor (KubeJS or JSON).
+	tintControllerScreen = true
+	#Screen color while the multiblock is not built, as #RRGGBB
+	unformedColor = "#FF6B5C"
+	#Screen color while the multiblock is built but not processing, as #RRGGBB
+	idleColor = "#5CFF89"
+	#Screen color while a recipe is running, as #RRGGBB
+	workingColor = "#FFC94D"
+	#Play the sound and show the particles a controller sets with workingSound / workingParticle
+	#while its machine is working. Controllers that set neither stay silent either way.
+	workingEffects = true
+	#Show the visual effects a structure adds, such as streams, drips, particles, beams and glows.
+	#Turn off to save frame time. Fluid shown inside tanks stays visible.
+	machineEffects = true
+	#Open the controller screen large (sized to the window) instead of small.
+	#The button in the screen's top-right corner switches it too.
+	bigScreen = true
+
+[effects]
+	#Detail of machine effects. HIGH keeps full detail within 24 blocks, MEDIUM within 12,
+	#LOW always draws the simple version. Lower is faster. A key binding can cycle this in game.
+	#Allowed Values: LOW, MEDIUM, HIGH
+	quality = "MEDIUM"
+	#How far away, in blocks, machine effects are drawn. Lower is faster.
+	# Default: 64
+	# Range: 8 ~ 256
+	viewDistance = 64
+	#Amount of effect particles such as smoke, steam and sparks, in percent. Lower is faster.
+	# Default: 100
+	# Range: 0 ~ 200
+	particleAmount = 100
+	#Most effect particles alive at once across all machines. New ones slow down past this.
+	# Default: 1500
+	# Range: 0 ~ 20000
+	maxParticles = 1500
+
+[ports]
+	#Show a status light on ports in their machine's state color.
+	statusLight = true

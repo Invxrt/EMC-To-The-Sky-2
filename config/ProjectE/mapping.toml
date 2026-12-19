@@ -148,6 +148,13 @@ logFoundExploits = true
 			#Determines whether this Recipe Type Mapper is enabled.
 			enabled = true
 
+		#Maps EMC Refinery recipes from Project Expansion.
+		[mappers.Crafting-Mapper.ProjectExpansionRefiningMapper]
+			#Determines whether this Recipe Type Mapper is enabled.
+			enabled = true
+			#Whether the EMC a refining recipe costs is added to the value of what it makes.
+			include_emc_cost = true
+
 	#Set EMC=0 for everything in the c:raw_materials tag.
 	[mappers.Raw-Ore-Blacklist-Mapper]
 		#Determines whether this EMC Mapper is enabled.

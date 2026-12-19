@@ -1,0 +1,78 @@
+4applied_energistics_2 (756685F2D321BF3A): imported from chapters/4applied_energistics_2.snbt
+4applied_energistics_2/certus_quartz_dust (072907E9C79B31D9): imported
+4applied_energistics_2/certus_quartz_dust (072907E9C79B31D9): no title, named after its first task item
+4applied_energistics_2/charged_certus_quartz_crystal (38645088462F86AD): imported
+4applied_energistics_2/charged_certus_quartz_crystal (38645088462F86AD): no title, named after its first task item
+4applied_energistics_2/fluix_dust (70C001D379776683): imported
+4applied_energistics_2/fluix_dust (70C001D379776683): no title, named after its first task item
+4applied_energistics_2/fluix_crystal (02A243F6F7BE4D65): imported
+4applied_energistics_2/fluix_crystal (02A243F6F7BE4D65): no title, named after its first task item
+4applied_energistics_2/charger (048208D1D1A7BB31): imported
+4applied_energistics_2/charger (048208D1D1A7BB31): no title, named after its first task item
+4applied_energistics_2/inscriber (4F0211D40B02903C): imported
+4applied_energistics_2/inscriber (4F0211D40B02903C): no title, named after its first task item
+4applied_energistics_2/calculation_processor_press (2749AB2997E313A9): imported
+4applied_energistics_2/calculation_processor_press (2749AB2997E313A9): no title, named after its first task item
+4applied_energistics_2/engineering_processor_press (628B751DF6268AFE): imported
+4applied_energistics_2/engineering_processor_press (628B751DF6268AFE): no title, named after its first task item
+4applied_energistics_2/logic_processor_press (201B2043F21FC90D): imported
+4applied_energistics_2/logic_processor_press (201B2043F21FC90D): no title, named after its first task item
+4applied_energistics_2/silicon_press (0B473CB88AD8C98D): imported
+4applied_energistics_2/silicon_press (0B473CB88AD8C98D): no title, named after its first task item
+4applied_energistics_2/sky_dust (1BC58B8FB246A96B): imported
+4applied_energistics_2/sky_dust (1BC58B8FB246A96B): no title, named after its first task item
+4applied_energistics_2/silicon (4F255EB0E3A73209): imported
+4applied_energistics_2/silicon (4F255EB0E3A73209): no title, named after its first task item
+4applied_energistics_2/controller (16FD0F71C9CF9556): imported
+4applied_energistics_2/controller (16FD0F71C9CF9556): no title, named after its first task item
+4applied_energistics_2/drive (5C7F37DB72635BE9): imported
+4applied_energistics_2/drive (5C7F37DB72635BE9): no title, named after its first task item
+4applied_energistics_2/fluix_glass_cable (40F68DDD76070A67): imported
+4applied_energistics_2/fluix_glass_cable (40F68DDD76070A67): no title, named after its first task item
+4applied_energistics_2/crafting_terminal (7DF8E5EB307FA38E): imported
+4applied_energistics_2/crafting_terminal (7DF8E5EB307FA38E): no title, named after its first task item
+4applied_energistics_2/terminal (56A02D42C0C1B03B): imported
+4applied_energistics_2/terminal (56A02D42C0C1B03B): no title, named after its first task item
+4applied_energistics_2/pattern_encoding_terminal (2633E4EC3E81A4F5): imported
+4applied_energistics_2/pattern_encoding_terminal (2633E4EC3E81A4F5): no title, named after its first task item
+4applied_energistics_2/cell_component_1k (6393224E38594C05): imported
+4applied_energistics_2/cell_component_1k (6393224E38594C05): no title, named after its first task item
+4applied_energistics_2/cell_component_4k (349F1D975382FD3B): imported
+4applied_energistics_2/cell_component_4k (349F1D975382FD3B): no title, named after its first task item
+4applied_energistics_2/cell_component_16k (45C32C5FAEB4FE90): imported
+4applied_energistics_2/cell_component_16k (45C32C5FAEB4FE90): no title, named after its first task item
+4applied_energistics_2/cell_component_64k (626EC37A8A070F4A): imported
+4applied_energistics_2/cell_component_64k (626EC37A8A070F4A): no title, named after its first task item
+4applied_energistics_2/cell_component_256k (6B823239C87AA8A7): imported
+4applied_energistics_2/cell_component_256k (6B823239C87AA8A7): no title, named after its first task item
+4applied_energistics_2/printed_calculation_processor (1DE100F282919884): imported
+4applied_energistics_2/printed_calculation_processor (1DE100F282919884): no title, named after its first task item
+4applied_energistics_2/logic_processor (560DEFD3F3E5F453): imported
+4applied_energistics_2/logic_processor (560DEFD3F3E5F453): no title, named after its first task item
+4applied_energistics_2/calculation_processor (57386AC078408357): imported
+4applied_energistics_2/calculation_processor (57386AC078408357): no title, named after its first task item
+4applied_energistics_2/engineering_processor (52F522777386C506): imported
+4applied_energistics_2/engineering_processor (52F522777386C506): no title, named after its first task item
+4applied_energistics_2/annihilation_core (1C05C53287B52D0D): imported
+4applied_energistics_2/annihilation_core (1C05C53287B52D0D): no title, named after its first task item
+4applied_energistics_2/formation_core (435D5E2B26AE223F): imported
+4applied_energistics_2/formation_core (435D5E2B26AE223F): no title, named after its first task item
+4applied_energistics_2/blank_pattern (1731BB55D446319B): imported
+4applied_energistics_2/blank_pattern (1731BB55D446319B): no title, named after its first task item
+4applied_energistics_2/pattern_provider (3360D7F419D266BE): imported
+4applied_energistics_2/pattern_provider (3360D7F419D266BE): no title, named after its first task item
+4applied_energistics_2/molecular_assembler (492F19A578B9A69A): imported
+4applied_energistics_2/molecular_assembler (492F19A578B9A69A): no title, named after its first task item
+4applied_energistics_2/1k_crafting_storage (49486BB60400A0F0): imported
+4applied_energistics_2/1k_crafting_storage (49486BB60400A0F0): no title, named after its first task item
+4applied_energistics_2/cell_component_1m (44065B11200611A4): imported
+4applied_energistics_2/cell_component_1m (44065B11200611A4): no title, named after its first task item
+4applied_energistics_2/cell_component_4m (3E999C2780AFD498): imported
+4applied_energistics_2/cell_component_4m (3E999C2780AFD498): no title, named after its first task item
+4applied_energistics_2/cell_component_16m (1E36E6E5638C8900): imported
+4applied_energistics_2/cell_component_16m (1E36E6E5638C8900): no title, named after its first task item
+4applied_energistics_2/cell_component_64m (316CFBDD0830F3A9): imported
+4applied_energistics_2/cell_component_64m (316CFBDD0830F3A9): no title, named after its first task item
+keep: true on 43 detect tasks, FTB Quests never lowers their progress
+4applied_energistics_2: wrote 37 quests
+ftbquests_ids.json: mapped 53 FTB Quests quest ids for progress migration
