@@ -1,0 +1,74 @@
+botania (05590C18C8013735): imported from chapters/botania.snbt
+botania/apothecary_default (6EA5208D3D30D58E): imported
+botania/apothecary_default (6EA5208D3D30D58E): no title, named after its first task item
+botania/botania (7BA69413CB439BA6): imported
+botania/botania (7BA69413CB439BA6): no title, named after its first task
+botania/livingrock (06543D25E12CFC8A): imported
+botania/livingrock (06543D25E12CFC8A): no title, named after its first task item
+botania/livingwood_log (7791906A0AE6FA62): imported
+botania/livingwood_log (7791906A0AE6FA62): no title, named after its first task item
+botania/pure_daisy (61446CAC774E188C): imported
+botania/pure_daisy (61446CAC774E188C): no title, named after its first task item
+botania/mana_pool (744A5C3B4D28A648): imported
+botania/mana_pool (744A5C3B4D28A648): no title, named after its first task item
+botania/mana_spreader (4CB68213F2BFBAF6): imported
+botania/mana_spreader (4CB68213F2BFBAF6): no title, named after its first task item
+botania/rune_water (2D95F7BFE53D9C53): imported
+botania/rune_water (2D95F7BFE53D9C53): no title, named after its first task item
+botania/mana_diamond (4D5DD203AA62BC92): imported
+botania/mana_diamond (4D5DD203AA62BC92): no title, named after its first task item
+botania/manasteel_ingot (522213247E83D233): imported
+botania/manasteel_ingot (522213247E83D233): no title, named after its first task item
+botania/runic_altar (0D072534413CBD68): imported
+botania/runic_altar (0D072534413CBD68): no title, named after its first task item
+botania/terra_plate (1DFB55EA5826B637): imported
+botania/terra_plate (1DFB55EA5826B637): no title, named after its first task item
+botania/rune_fire (78A9ADF2B22A8B0F): imported
+botania/rune_fire (78A9ADF2B22A8B0F): no title, named after its first task item
+botania/rune_mana (4FE9791DCBE2E0FC): imported
+botania/rune_mana (4FE9791DCBE2E0FC): no title, named after its first task item
+botania/rune_air (4BAB0805ADD05939): imported
+botania/rune_air (4BAB0805ADD05939): no title, named after its first task item
+botania/rune_earth (76EF85F2ED280FEF): imported
+botania/rune_earth (76EF85F2ED280FEF): no title, named after its first task item
+botania/terrasteel_ingot (133F82A5B64DA96D): imported
+botania/terrasteel_ingot (133F82A5B64DA96D): no title, named after its first task item
+botania/gaia_pylon (396F6699D828F8FA): imported
+botania/gaia_pylon (396F6699D828F8FA): no title, named after its first task item
+botania/alfheim (2B30A738EC42C965): imported
+botania/dragonstone (25707D0005A89B6D): imported
+botania/dragonstone (25707D0005A89B6D): no title, named after its first task item
+botania/mana_infuser (06BE23C539AF9670): imported
+botania/mana_infuser (06BE23C539AF9670): no title, named after its first task item
+botania/pixie_dust (3CEFCF72631E50FE): imported
+botania/pixie_dust (3CEFCF72631E50FE): no title, named after its first task item
+botania/elementium_ingot (493D4EDEF963E647): imported
+botania/elementium_ingot (493D4EDEF963E647): no title, named after its first task item
+botania/alfsteel_ingot (56C21C352BCE08F1): imported
+botania/alfsteel_ingot (56C21C352BCE08F1): no title, named after its first task item
+botania/alfsteel_pylon (193FAA2786F7CDA0): imported
+botania/alfsteel_pylon (193FAA2786F7CDA0): no title, named after its first task item
+botania/life_essence (2302370C0DA0EDB9): imported
+botania/life_essence (2302370C0DA0EDB9): no title, named after its first task item
+botania/gaia_ingot (597ADF190DB58E31): imported
+botania/gaia_ingot (597ADF190DB58E31): no title, named after its first task item
+botania/generating_flowers (387D71D4CE4756CF): imported
+botania/venus_core (105F947A343411A7): imported
+botania/venus_core (105F947A343411A7): no title, named after its first task item
+botania/terrasteel_ingot_2 (3D2161CBAD35E9B6): imported
+botania/terrasteel_ingot_2 (3D2161CBAD35E9B6): no title, named after its first task item
+botania/manasteel_ingot_2 (4B4B3665C749F773): imported
+botania/manasteel_ingot_2 (4B4B3665C749F773): no title, named after its first task item
+botania/alfsteel_ingot_2 (41C449A95B0066D8): imported
+botania/alfsteel_ingot_2 (41C449A95B0066D8): no title, named after its first task item
+botania/gaia_ingot_2 (230775A6CAE8CFB3): imported
+botania/gaia_ingot_2 (230775A6CAE8CFB3): no title, named after its first task item
+botania/mana_pearl (40CECFD6EE9494C7): imported
+botania/mana_pearl (40CECFD6EE9494C7): no title, named after its first task item
+botania/elementium_ingot_2 (7798379B32B50F86): imported
+botania/elementium_ingot_2 (7798379B32B50F86): no title, named after its first task item
+botania/venus_globe (3EAC297639B62128): imported
+botania/venus_globe (3EAC297639B62128): no title, named after its first task item
+keep: true on 50 detect tasks, FTB Quests never lowers their progress
+botania: wrote 36 quests
+ftbquests_ids.json: mapped 127 FTB Quests quest ids for progress migration

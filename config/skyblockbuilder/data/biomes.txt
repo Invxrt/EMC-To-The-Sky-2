@@ -87,6 +87,7 @@ minecraft:windswept_gravelly_hills
 minecraft:windswept_hills
 minecraft:windswept_savanna
 minecraft:wooded_badlands
+quark:glimmering_weald
 twilightforest:clearing
 twilightforest:dark_forest
 twilightforest:dark_forest_center

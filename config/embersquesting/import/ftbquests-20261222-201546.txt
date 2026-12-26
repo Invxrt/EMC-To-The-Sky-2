@@ -1,0 +1,80 @@
+just_dire_things (71BBF355231AF2E8): imported from chapters/just_dire_things.snbt
+just_dire_things/just_dire_things (7837DB6D9D38FC74): imported
+just_dire_things/gooblock_tier1 (1D6F26199547F494): imported
+just_dire_things/gooblock_tier1 (1D6F26199547F494): no title, named after its first task item
+just_dire_things/gooblock_tier2 (6163A49FBFB1E1ED): imported
+just_dire_things/gooblock_tier2 (6163A49FBFB1E1ED): no title, named after its first task item
+just_dire_things/gooblock_tier3 (3B33CDC729A0AD03): imported
+just_dire_things/gooblock_tier3 (3B33CDC729A0AD03): no title, named after its first task item
+just_dire_things/gooblock_tier4 (2A7511B30D8BABDD): imported
+just_dire_things/gooblock_tier4 (2A7511B30D8BABDD): no title, named after its first task item
+just_dire_things/raw_ferricore (428506331435FA1D): imported
+just_dire_things/raw_ferricore (428506331435FA1D): no title, named after its first task item
+just_dire_things/ferricore_ingot (472DF85BC5849FF9): imported
+just_dire_things/ferricore_ingot (472DF85BC5849FF9): no title, named after its first task item
+just_dire_things/blockbreakert1 (0B3F77CE61560AE9): imported
+just_dire_things/blockbreakert1 (0B3F77CE61560AE9): no title, named after its first task item
+just_dire_things/blockplacert1 (6AA23E7C704067D6): imported
+just_dire_things/blockplacert1 (6AA23E7C704067D6): no title, named after its first task item
+just_dire_things/clickert1 (02F2959522AF6CBD): imported
+just_dire_things/clickert1 (02F2959522AF6CBD): no title, named after its first task item
+just_dire_things/sensort1 (542374EB651CAB0A): imported
+just_dire_things/sensort1 (542374EB651CAB0A): no title, named after its first task item
+just_dire_things/droppert1 (51A6BF9DA50DE462): imported
+just_dire_things/droppert1 (51A6BF9DA50DE462): no title, named after its first task item
+just_dire_things/blockswappert1 (547095924FD78B6D): imported
+just_dire_things/blockswappert1 (547095924FD78B6D): no title, named after its first task item
+just_dire_things/fluidcollectort1 (0CCF266AD4962BBE): imported
+just_dire_things/fluidcollectort1 (0CCF266AD4962BBE): no title, named after its first task item
+just_dire_things/fluidplacert1 (32C0B1C1874ABF9A): imported
+just_dire_things/fluidplacert1 (32C0B1C1874ABF9A): no title, named after its first task item
+just_dire_things/generatorfluidt1 (61BD6D3DCBC1DD09): imported
+just_dire_things/generatorfluidt1 (61BD6D3DCBC1DD09): no title, named after its first task item
+just_dire_things/generatort1 (536796C84484489E): imported
+just_dire_things/generatort1 (536796C84484489E): no title, named after its first task item
+just_dire_things/raw_blazegold (2B3F532D2384FDAD): imported
+just_dire_things/raw_blazegold (2B3F532D2384FDAD): no title, named after its first task item
+just_dire_things/blazegold_ingot (079A753AD9CF0919): imported
+just_dire_things/blazegold_ingot (079A753AD9CF0919): no title, named after its first task item
+just_dire_things/portal_gun (7F85D8151488007B): imported
+just_dire_things/portal_gun (7F85D8151488007B): no title, named after its first task item
+just_dire_things/playeraccessor (49F6A7DDDC7F6E56): imported
+just_dire_things/playeraccessor (49F6A7DDDC7F6E56): no title, named after its first task item
+just_dire_things/energytransmitter (34D509637B51A563): imported
+just_dire_things/energytransmitter (34D509637B51A563): no title, named after its first task item
+just_dire_things/experienceholder (761E69EB41DD79FC): imported
+just_dire_things/experienceholder (761E69EB41DD79FC): no title, named after its first task item
+just_dire_things/creaturecatcher (4C8DB79797AE50C6): imported
+just_dire_things/creaturecatcher (4C8DB79797AE50C6): no title, named after its first task item
+just_dire_things/creaturecatcher (4C8DB79797AE50C6): item task legacy nbt on justdirethings:creaturecatcher ignored
+just_dire_things/time_wand (79763AF7B916CDD0): imported
+just_dire_things/time_wand (79763AF7B916CDD0): no title, named after its first task item
+just_dire_things/inventoryholder (43B72357FE88D850): imported
+just_dire_things/inventoryholder (43B72357FE88D850): no title, named after its first task item
+just_dire_things/celestigem (10BE3CF24947F78E): imported
+just_dire_things/celestigem (10BE3CF24947F78E): no title, named after its first task item
+just_dire_things/blockbreakert2 (4084BF0D97B2E335): imported
+just_dire_things/blockbreakert2 (4084BF0D97B2E335): no title, named after its first task item
+just_dire_things/blockplacert2 (3DAC17C3BC693DB2): imported
+just_dire_things/blockplacert2 (3DAC17C3BC693DB2): no title, named after its first task item
+just_dire_things/clickert2 (0A210FA73683B88D): imported
+just_dire_things/clickert2 (0A210FA73683B88D): no title, named after its first task item
+just_dire_things/sensort2 (729517EA5848C8EE): imported
+just_dire_things/sensort2 (729517EA5848C8EE): no title, named after its first task item
+just_dire_things/droppert2 (7CAFA9DB54B308B0): imported
+just_dire_things/droppert2 (7CAFA9DB54B308B0): no title, named after its first task item
+just_dire_things/fluidcollectort2 (0283ADA1346AD197): imported
+just_dire_things/fluidcollectort2 (0283ADA1346AD197): no title, named after its first task item
+just_dire_things/fluidplacert2 (009E5C4501E1884A): imported
+just_dire_things/fluidplacert2 (009E5C4501E1884A): no title, named after its first task item
+just_dire_things/raw_eclipsealloy (5D3F5CCEB0E74298): imported
+just_dire_things/raw_eclipsealloy (5D3F5CCEB0E74298): no title, named after its first task item
+just_dire_things/eclipsealloy_ingot (51E46B8761A7299F): imported
+just_dire_things/eclipsealloy_ingot (51E46B8761A7299F): no title, named after its first task item
+just_dire_things/paradoxmachine (6506A8EE01B02B10): imported
+just_dire_things/paradoxmachine (6506A8EE01B02B10): no title, named after its first task item
+just_dire_things/blockswappert2 (5D7CA42FDB0CB1BA): imported
+just_dire_things/blockswappert2 (5D7CA42FDB0CB1BA): no title, named after its first task item
+keep: true on 37 detect tasks, FTB Quests never lowers their progress
+just_dire_things: wrote 38 quests
+ftbquests_ids.json: mapped 91 FTB Quests quest ids for progress migration

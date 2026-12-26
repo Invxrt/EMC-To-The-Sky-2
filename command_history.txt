@@ -1,50 +1,45 @@
-/eq scene capture -12 69 11 -14 72 13
+/tts2core reload
+/reload
 /kjs hand
 /reload
-/eq scene capture 3 67 -5
-/eq scene capture 3 67 -5 2 69 -5
-/eq scene capture 3 67 -5 2 69 -6
-/eq scene capture 3 67 -5 2 69 -5
-/eq scene capture 3 67 -5 3 69 -5
-/eq scene capture 3 67 -5 1 69 -5
-/eq scene capture 6 69 -6
-/eq scene capture 6 69 -6 4 68 -2
-/eq scene capture 6 68 -6 4 68 -2
-/eq scene capture 6 67 -6 4 68 -2
-/eq scene capture 6 67 -6 4 69 -2
-/eq scene capture 6 67 -6 4 69 0
-/eq scene capture 6 67 -6 4 69 -5
-/eq scene capture 6 67 -6 4 69 -4
-/projecte setemc 1
-/kjs hand
+/tts2core reload
 /reload
 /kjs hand
 /reload
 /kjs hand
 /reload
-/kjs hand
+/relaod
 /reload
-/projecte setemc 18
-/eq reload
-/kjs hand
-/gamemode survival
-/gamemode creative
-/reload
-/give Invxrt_exe barrier
-/reload
-/kjs hand
-/reload
-/kjs hand
-/reload
-/projecte setemc 1000000
-/px
+/eq scene
+/eq scene capture 0 70 -2
+/eq scene capture 0 70 -2 2 72 -4
+/projecte setemc 19
 /px reloademc
+/projecte setemc 19
+/px reloademc
+/back
+/kill
+/projecte setemc 1
+/px reloademc
+/reload
+/kjs hand
+/reload
+/eq reload
 /eq import
 /eq import ftbquests
-/give Invxrt_exe factory_blocks:megacell
-/projecte setemc 16
-/px reloademc
+/reload
+/gamemode survival
+/fly
+/gamemode creative
 /projecte setemc 64
-/projecte setemc 256
+/px reloademc
+/eq reload
+/projecte setemc 128
 /px reloademc
 /reload
+/eq import ftbquests
+/eq reload
+/projecte setemc 2
+/px reloademc
+/projecte setemc 50000
+/px reloademc

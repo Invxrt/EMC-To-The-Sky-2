@@ -10,11 +10,18 @@ ServerEvents.recipes((event) => {
   );
   // Compressed Grout to molten grout
   PMW.melt(event, "kubejs:compressed_grout", "kubejs:molten_grout", 250);
-  // Molten Grout to Tier 1 Small Core
-  PMW.itemCast(
+  // Molten Grout to Tier 1 Core Crafter Controller
+  PMW.blockCast(
     event,
-    "to_the_sky_2_core:tier_1_small_core",
-    "minecraft:air",
+    'to_the_sky_2_core:core_crafter_tier_1_controller',
+    "minecraft:stone",
+    "kubejs:molten_grout",
+    250,
+  );
+  PMW.blockCast(
+    event,
+    'kubejs:tier_1_crafter_wall',
+    "minecraft:dirt",
     "kubejs:molten_grout",
     250,
   );

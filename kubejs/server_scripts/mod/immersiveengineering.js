@@ -1,14 +1,8 @@
 ServerEvents.recipes((event) => {
-  // metal_press: (result, input, mold, energy)
-  event.custom({
-    type: "immersiveengineering:metal_press",
-    energy: 2400,
-    input: {
-      item: "kubejs:compressed_tier_1_agglomerate",
-    },
-    mold: "immersiveengineering:mold_plate",
-    result: {
-      item: "to_the_sky_2_core:tier_2_small_core",
-    },
+  // Progression Recipes
+  event.shaped(Item.of('immersiveengineering:heavy_engineering', 1), ['ABA', 'BCB', 'ABA'], {
+    A: 'immersiveengineering:sheetmetal_steel',
+    B: 'immersiveengineering:component_steel',
+    C: 'alltheores:steel_block'
   });
 });

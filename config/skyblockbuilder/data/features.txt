@@ -395,6 +395,13 @@ productivebees:sugar_cane_nest
 productivebees:warped_fungus_bees
 productivebees:warped_fungus_bees_grown
 projectexpansion:ore_ianthium
+quark:ancient_tree
+quark:blue_blossom
+quark:glow_shrooms
+quark:lavender_blossom
+quark:orange_blossom
+quark:red_blossom
+quark:yellow_blossom
 rftoolsbase:dimshard_dimensions
 rftoolsbase:dimshard_end
 rftoolsbase:dimshard_nether

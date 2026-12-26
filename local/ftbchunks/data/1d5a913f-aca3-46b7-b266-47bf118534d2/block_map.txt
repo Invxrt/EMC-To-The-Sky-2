@@ -1,0 +1,12 @@
+#52B53D minecraft:air
+#840F59 minecraft:bedrock
+#F522F4 minecraft:chest
+#765659 to_the_sky_2_core:core_crafter_tier_1_controller
+#27FBB8 to_the_sky_2_core:core_crafter_tier_2_controller
+#F932CD exdeorum:end_cake
+#A8CFF4 minecraft:end_stone
+#3F84B7 minecraft:grass_block
+#4A5E4E minecraft:obsidian
+#872D76 minecraft:snow
+#7442D1 kubejs:tier_1_crafter_wall
+#520C70 kubejs:tier_2_crafter_wall
